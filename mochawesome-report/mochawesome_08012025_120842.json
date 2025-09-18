@@ -1,0 +1,201 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 6,
+    "passes": 6,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-08-01T15:02:14.878Z",
+    "end": "2025-08-01T15:02:42.358Z",
+    "duration": 27480,
+    "testsRegistered": 6,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "cf70346f-dec9-4a85-bca2-ef14695fdd71",
+      "title": "",
+      "fullFile": "cypress\\e2e\\cadastro-massa.cy.js",
+      "file": "cypress\\e2e\\cadastro-massa.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+          "title": "Funcionalidade de Cadastro de Usuários",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 5339,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "7a112375-ea65-4a43-827c-8b4956d50bcf",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 3345,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "ba9c0887-ba9f-4c5c-a23a-17e6aa1e2067",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 3958,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "1b6042b4-538b-4dac-8904-6c443739bef9",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 3601,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "9c1a6646-3ac4-4f11-aa9d-ce575ee20a8b",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 3264,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "945a4ba2-b044-4e15-b3ab-043816b70bb5",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve preencher o formulário corretamente e cadastrar o usuário",
+              "fullTitle": "Funcionalidade de Cadastro de Usuários Deve preencher o formulário corretamente e cadastrar o usuário",
+              "timedOut": null,
+              "duration": 4348,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Limpa e digita o nome do usuário\ncy.get('[data-test=\"input-name\"]').clear().type(usuario.name);\n// Limpa e digita o email do usuário\ncy.get('[data-test=\"input-email\"]').clear().type(usuario.email);\n// Limpa e digita a senha do usuário\ncy.get('[data-test=\"input-password\"]').clear().type(usuario.password);\n// Limpa e digita a confirmação da senha do usuário\ncy.get('[data-test=\"input-confirm-password\"]').clear().type(usuario.password);\n// Clica no botão de submissão do formulário de cadastro\ncy.get('[data-test=\"submit-button\"]').click();",
+              "err": {},
+              "uuid": "f8d6dc1e-366f-42e3-8f84-6f92f1012174",
+              "parentUUID": "a011ab86-1c6a-4aa1-a17e-07ae7b0d92c0",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "7a112375-ea65-4a43-827c-8b4956d50bcf",
+            "ba9c0887-ba9f-4c5c-a23a-17e6aa1e2067",
+            "1b6042b4-538b-4dac-8904-6c443739bef9",
+            "9c1a6646-3ac4-4f11-aa9d-ce575ee20a8b",
+            "945a4ba2-b044-4e15-b3ab-043816b70bb5",
+            "f8d6dc1e-366f-42e3-8f84-6f92f1012174"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 23855,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDIr": "cypress/results",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "timestamp": "mmddyyyy_hhmmss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

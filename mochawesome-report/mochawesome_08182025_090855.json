@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2025-08-19T00:07:24.742Z",
+    "end": "2025-08-19T00:07:55.417Z",
+    "duration": 30675,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "bcc7b70d-c396-4a3f-910c-14703ca63d64",
+      "title": "",
+      "fullFile": "cypress\\e2e\\api-mensagens.cy.js",
+      "file": "cypress\\e2e\\api-mensagens.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "edda25c2-91b4-40ce-9e3b-06fe194bfb85",
+          "title": "Testes da API de Mensagens do AdoPet",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve fazer uma requisição GET para a API de mensagens e validar a resposta",
+              "fullTitle": "Testes da API de Mensagens do AdoPet Deve fazer uma requisição GET para a API de mensagens e validar a resposta",
+              "timedOut": null,
+              "duration": 30486,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// Realiza uma requisição HTTP GET para o endpoint de mensagens\ncy.request({\n  method: 'GET',\n  url: 'https://adopet-api-i8qu.onrender.com/mensagem/e8fed165-6685-45ed-bcc9-0e27fcc27c48',\n  headers: Cypress.env()\n}).then(res => {\n  // Asserções para validar a resposta da API:\n  // 1. Verifica se o status da resposta é 200 (OK)\n  expect(res.status).to.be.equal(200);\n  // 2. Verifica se o corpo da resposta não está vazio\n  expect(res.body).is.not.empty;\n  // 3. Verifica se o corpo da resposta possui a propriedade 'msg'\n  // Este assume que a resposta JSON tem uma chave 'msg'.\n  expect(res.body).to.have.property('msg');\n});",
+              "err": {
+                "message": "CypressError: `cy.request()` timed out waiting `30000ms` for a response from your server.\n\nThe request we sent was:\n\nMethod: GET\nURL: https://adopet-api-i8qu.onrender.com/mensagem/e8fed165-6685-45ed-bcc9-0e27fcc27c48\n\nNo response was received within the timeout.\n\nhttps://on.cypress.io/request",
+                "estack": "CypressError: `cy.request()` timed out waiting `30000ms` for a response from your server.\n\nThe request we sent was:\n\nMethod: GET\nURL: https://adopet-api-i8qu.onrender.com/mensagem/e8fed165-6685-45ed-bcc9-0e27fcc27c48\n\nNo response was received within the timeout.\n\nhttps://on.cypress.io/request\n    at <unknown> (http://localhost:55784/__cypress/runner/cypress_runner.js:133045:70)\n    at tryCatcher (http://localhost:55784/__cypress/runner/cypress_runner.js:1807:23)\n    at <unknown> (http://localhost:55784/__cypress/runner/cypress_runner.js:4186:41)\n    at tryCatcher (http://localhost:55784/__cypress/runner/cypress_runner.js:1807:23)\n    at Promise._settlePromiseFromHandler (http://localhost:55784/__cypress/runner/cypress_runner.js:1519:31)\n    at Promise._settlePromise (http://localhost:55784/__cypress/runner/cypress_runner.js:1576:18)\n    at Promise._settlePromise0 (http://localhost:55784/__cypress/runner/cypress_runner.js:1621:10)\n    at Promise._settlePromises (http://localhost:55784/__cypress/runner/cypress_runner.js:1697:18)\n    at _drainQueueStep (http://localhost:55784/__cypress/runner/cypress_runner.js:2407:12)\n    at _drainQueue (http://localhost:55784/__cypress/runner/cypress_runner.js:2400:9)\n    at Async._drainQueues (http://localhost:55784/__cypress/runner/cypress_runner.js:2416:5)\n    at Async.drainQueues (http://localhost:55784/__cypress/runner/cypress_runner.js:2286:14)\nFrom Your Spec Code:\n    at Context.eval (webpack://cypress/./cypress/e2e/api-mensagens.cy.js:16:15)",
+                "diff": null
+              },
+              "uuid": "9c3fdabd-baa5-4c0a-a035-a6606980e50b",
+              "parentUUID": "edda25c2-91b4-40ce-9e3b-06fe194bfb85",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "9c3fdabd-baa5-4c0a-a035-a6606980e50b"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 30486,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDIr": "cypress/results",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "timestamp": "mmddyyyy_hhmmss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}
